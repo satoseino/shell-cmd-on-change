@@ -21,7 +21,8 @@ a shell command that syncs your local dependencies against the lock file.
 The shell command is executed only when all of the following conditions are met.
 
 - Triggered at the post-merge stage. This hook doesn't allow itself to be triggered at other stages, not even "manual".
-- The message of the last `HEAD` reflog entry starts with `pull:` or `merge`. That is, the last movement of `HEAD` is due
+- The message of the last `HEAD` reflog entry starts with `pull:`, `pull ` (a `git pull` with arguments, e.g.
+  `pull --ff-only origin main: Fast-forward`), or `merge`. That is, the last movement of `HEAD` is due
   to `git pull` or `git merge`.
 - At least one of the watched files changed between `HEAD` and its last position.
 

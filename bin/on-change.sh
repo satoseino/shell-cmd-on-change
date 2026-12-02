@@ -88,7 +88,7 @@ main() {
     return 1
   fi
 
-  if ! [[ $msg =~ ^pull: ]] && ! [[ $msg =~ ^merge ]]; then
+  if ! [[ $msg =~ ^pull[:\ ] ]] && ! [[ $msg =~ ^merge ]]; then
     _log_error "The last HEAD reflog is neither a merge nor a pull."
 
     return 1
